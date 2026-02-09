@@ -1,0 +1,26 @@
+
+.button-container{
+  /* border: 2px solid black; */
+  border-top: 1px solid rgba(77, 75, 75, 0.573);
+  margin: 1rem;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.button-container button{
+  padding: 0.5rem 1rem ;
+  border: none;
+  outline: none;
+  font-size: .9rem;
+  font-weight: 550;
+  background: red;
+  color: white;
+  border-radius: 0.7rem;
+}
+
+.button-container button:disabled{
+  background: darkred;
+}

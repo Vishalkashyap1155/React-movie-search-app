@@ -1,0 +1,106 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: rgba(211, 206, 206, 0.482);
+}
+
+.container-box{
+    height: 100%;
+       width: 100%;
+       min-height: calc(100vh - 60px);
+        
+}
+
+.container{
+  width: 100%;
+  margin: 0 auto;
+  /* border: 2px solid black; */
+ 
+  /* height:  auto; */
+   /* min-height: calc(100vh - 200px); */
+  padding: 1rem;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 3rem;
+   
+
+}
+
+.container .poster{
+  flex-basis: 20%;
+  box-shadow: 0 0 10px black;
+  padding: 1rem;
+  height: 50vh;
+  min-height: 50vh;
+  border-radius: 1rem;
+  align-self: stretch;
+  overflow: hidden;
+  background-color: rgba(188, 107, 7, 0.682);
+  transition: all .3s;
+  cursor: pointer;
+}
+
+.container .poster:hover{
+  transform: scale(1.1);
+  box-shadow: 0 0 10px green;
+}
+
+.container  a{
+   flex-basis: 20%;
+  text-decoration: none;
+  color: black;
+  display: block;
+    height: 50vh;
+  min-height: 50vh;
+}
+
+
+.container .poster .img{
+    width: 100%;
+  height: 85%;
+   margin-bottom: .5rem;
+   box-shadow: 0 0 10px black;
+   border-radius: 1rem;
+   text-align: center;
+   background: white;
+}
+
+.container .poster img{
+  width: 100%;
+  height: 100%;
+  border-radius: .5rem;
+ 
+}
+
+.movie-details{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: white;
+  height: 6vh;
+  padding: 0 0.5rem;
+  border-radius: .5rem;
+}
+
+.movie-details p{
+  font-size: 1.2rem;
+  font-weight: 550;
+}
+
+.container .movie-details h1{
+  font-size: 1rem;
+  font-weight: 550;
+}
+
+.container .movie-details p{
+  font-size: .8rem;
+}
+
+
+
